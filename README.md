@@ -1,3 +1,6 @@
+<img width="1252" height="841" alt="image" src="https://github.com/user-attachments/assets/450c3271-9422-45eb-9cd3-c76480c19358" />
+
+
 # soloWork v2 — идентификация по походке по 18 точкам
 
 Отдельная версия проекта `soloWork`, переписанная под **новую 18-точечную YOLO-pose модель**.
