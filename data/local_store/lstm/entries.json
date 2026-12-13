@@ -1,0 +1,174 @@
+{
+  "ids": [
+    "a8261c6b46604b779099af7b1fdb970a",
+    "cd76fd0f7f7547758339f8c1c81d7877",
+    "07b7a8e174244c78bffb48df3c2c7caa",
+    "b6387e658d6b44d7a41905182df679a8",
+    "6cbdcb65443d4987945d733d68602d9f",
+    "ba68953de1d24275a51a16cebffcff84",
+    "816cd466601f452b9a555997b143caed",
+    "9de59837420341a4bcb325f2ef43d94e",
+    "d03a854d31124c4eb3e92c275fb453c5",
+    "2bf0e7ba9c1d40f499d718372e98bfc0",
+    "f792230d04944d16bf23f62348662b9f",
+    "02e633941a8d499988177b21db13555e",
+    "3915e3d06d134597b63d54860e1b26c8",
+    "f80b712f17d04c3dac10aaa68fd118c6",
+    "9c6aebede11e418fadfd3e69fc816880",
+    "40068f8aba1e4b76b6bd6fee249560e2",
+    "cd6c48c6023d4badb670447aaadf2d52",
+    "f3b0433de3634055b32e98820bef6240",
+    "6214c10cdd5143bd997a5fbe0dd7ae31",
+    "511d3b80c49b4ae6aae0086bb59639b2",
+    "838721139ec64590b97733ebfd3ad47f"
+  ],
+  "metadata": [
+    {
+      "name": "P001 / 001-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\001-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P001 / 001-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\001-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P002 / 002-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\002-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P002 / 002-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\002-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P003 / 003-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\003-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P003 / 003-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\003-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P004 / 004-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\004-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P004 / 004-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\004-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P005 / 005-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\005-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P005 / 005-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\005-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P006 / 006-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\006-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P006 / 006-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\006-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P007 / 007-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\007-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P007 / 007-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\007-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P008 / 008-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\008-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P008 / 008-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\008-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P009 / 009-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\009-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P009 / 009-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\009-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P010 / 010-5",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\010-5.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "P010 / 010-6",
+      "description": "demo val",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\010-6.mp4",
+      "created": "seed",
+      "mode": "lstm"
+    },
+    {
+      "name": "001-5",
+      "description": "шестак",
+      "video": "C:\\Users\\bognad\\Desktop\\Project\\DetecorMovePeople\\soloWork\\Dataset\\BULGAKOV\\Dataset2\\val\\001-5.mp4",
+      "mode": "lstm",
+      "created": "2026-12-13T20:52:02"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Веса YOLO не публикуются — положить в models/ вручную
+models/best.pt
+models/*.onnx
+
+# Служебные файлы самопроверки
+data/local_store/_self_test/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
